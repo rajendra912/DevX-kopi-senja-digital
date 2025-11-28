@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Es Kopi Susu Senja",
+    "description": "Perpaduan kopi, susu creamy, dan gula aren pilihan.",
+    "price": 22000,
+    "category": "Kopi",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Americano Dingin",
+    "description": "Espresso murni dengan air es, segar dan kuat.",
+    "price": 18000,
+    "category": "Kopi",
+    "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Matcha Latte",
+    "description": "Bubuk matcha premium Jepang dengan susu segar.",
+    "price": 25000,
+    "category": "Non-Kopi",
+    "image": "https://images.unsplash.com/photo-1515825838458-f2a94b20105a?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Kentang Goreng Keju",
+    "description": "Kentang goreng renyah dengan saus keju spesial.",
+    "price": 15000,
+    "category": "Snack",
+    "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Roti Bakar Coklat",
+    "description": "Roti bakar tebal dengan isian coklat lumer.",
+    "price": 20000,
+    "category": "Snack",
+    "image": "https://images.unsplash.com/photo-1584776296944-ab6fb57b0bdd?q=80&w=1000&auto=format&fit=crop"
+  }
+]
